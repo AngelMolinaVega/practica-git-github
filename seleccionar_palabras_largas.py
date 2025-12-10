@@ -1,4 +1,5 @@
 def seleccionar_palabras_largas(palabras, longitud_minima):
+    # Este comentario es para la practica git y poder aprovar contigo dani.
     # Validar que longitud_minima es un entero
     if type(longitud_minima) is not int:
         raise TypeError("El parámetro longitud_minima debe ser un entero.")
